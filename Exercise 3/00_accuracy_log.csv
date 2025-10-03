@@ -1,0 +1,4 @@
+date,model,param,train_start,train_end,train_acc_rmse,forecast_point,forecast_start,forecast_end,mae_percent
+16/12/2021,05_best_model_0.pkl,"{'learning_rate': 0.01, 'max_depth': 3, 'n_estimators': 100}",1/04/2017,1/11/2021,3.099987015,1/12/2021,1/12/2021,1/03/2022,10.38545455
+16/01/2022,05_best_model_1.pkl,"{'learning_rate': 0.01, 'max_depth': 5, 'n_estimators': 100}",1/04/2017,1/12/2021,2.400547712,1/01/2022,1/01/2022,1/04/2022,25.53807534
+16/02/2022,05_best_model_2.pkl,"{'learning_rate': 0.01, 'max_depth': 3, 'n_estimators': 50}",1/04/2017,1/01/2022,3.641143872,1/02/2022,1/02/2022,1/05/2022,4.522924411400248
